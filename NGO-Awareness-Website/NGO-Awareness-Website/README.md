@@ -43,7 +43,7 @@ This project uses **Java Servlets**, so it needs a servlet container such as Apa
    javac -cp "path/to/servlet-api.jar:path/to/mysql-connector-j.jar" \
        -d WEB-INF/classes src/com/inamigos/foundation/*.java
    ```
-3. Create the MySQL database and update credentials in `DatabaseConnection.java`:
+3. Create the MySQL database and update credentials in `DatabaseConnection.java` with your own MySQL username/password:
    ```sql
    CREATE DATABASE inamigos_foundation;
    ```
@@ -67,3 +67,8 @@ If you just want to preview the design, open `index.html` directly in a browser 
 - All animations (fade-in hero, card hover elevation, image zoom) are pure CSS — no JS animation libraries.
 - Mobile navigation uses a CSS-only checkbox toggle (no JS).
 - Forms include both HTML5 validation (`required`, `pattern`, `type=email`) and server-side validation in the servlets.
+- ✅ Fully tested locally with Apache Tomcat 9 and MySQL 8 — registration and contact forms confirmed working end-to-end.
+
+## Author
+
+Aditi Sahu
